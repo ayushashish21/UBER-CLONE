@@ -3,8 +3,8 @@ import axios from "axios";
 import "remixicon/fonts/remixicon.css";
 
 import CaptainDetails from "../components/CaptainDetails";
-import RidePopup from "../components/RidePopup";
-import ConfirmRidePopup from "../components/ConfirmRidePopup";
+import RidePopup from "../components/RidePopUp";
+import ConfirmRidePopup from "../components/ConfirmRidePopUp";
 import LiveTracking from "../components/LiveTracking";
 import { getCaptainDashboard } from "../services/dashboardService";
 import { SocketContext } from "../context/SocketContext";
