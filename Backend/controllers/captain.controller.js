@@ -73,7 +73,12 @@ module.exports.loginCaptain = async (req, res, next) => {
 
     const token = captain.generateAuthToken();
 
-    res.cookie('token', token);
+    const isProd = process.env.NODE_ENV === "production";
+    res.cookie("token", token, {
+        httpOnly: true,
+        secure: isProd,
+        sameSite: isProd ? "none" : "lax",
+    });
 
     res.status(200).json({ token, captain });
 }
