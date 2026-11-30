@@ -84,7 +84,6 @@ const UserLogin = () => {
                 >
                     Sign in as Captain
                 </Link>
-            <p className="text-xs text-slate-400 text-center mt-3">Portfolio Demo Project — Not affiliated with any commercial ride-hailing service.</p>
             </div>
         </div>
     )
