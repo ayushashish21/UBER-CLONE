@@ -15,7 +15,7 @@
 
 # 🌐 Live Demo
 
-* **Frontend (Vercel):** `https://your-veloride-domain.vercel.app` *(replace with your updated Vercel URL)*
+* **Frontend (Vercel):** `https://veloride-app.vercel.app/` 
 * **Backend API (Render):** `https://uber-clone-qf7d.onrender.com`
 
 > **Note**
