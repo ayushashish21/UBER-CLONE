@@ -88,9 +88,9 @@ const CaptainSignup = () => {
     <div className="px-5 py-5 h-screen flex flex-col justify-between max-w-md mx-auto bg-white shadow-xl overflow-y-auto">
       <div>
         <img 
-          className="w-16 mb-6" 
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/960px-Uber_logo_2018.svg.png" 
-          alt="Uber Driver Logo" 
+          className="w-32 mb-6" 
+          src="/veloride-logo.svg" 
+          alt="VeloRide Captain Logo" 
         />
         <form onSubmit={submitHandler}>
           

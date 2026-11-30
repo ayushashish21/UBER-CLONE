@@ -77,9 +77,9 @@ const UserSignup = () => {
     <div className="px-5 py-5 h-screen flex flex-col justify-between max-w-md mx-auto bg-white shadow-xl overflow-y-auto">
       <div>
         <img 
-          className="w-16 mb-6" 
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/960px-Uber_logo_2018.svg.png" 
-          alt="Uber Logo" 
+          className="w-32 mb-6" 
+          src="/veloride-logo.svg" 
+          alt="VeloRide Logo" 
         />
         <form onSubmit={submitHandler}>
           <h3 className="text-base font-medium mb-2 text-slate-900">Name</h3>

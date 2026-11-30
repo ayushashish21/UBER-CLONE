@@ -16,8 +16,8 @@ const paymentStyle = {
 };
 
 const vehicleName = {
-    car: "UberGo",
-    auto: "UberAuto",
+    car: "VeloGo",
+    auto: "VeloAuto",
     motorcycle: "Motor Bike",
 };
 

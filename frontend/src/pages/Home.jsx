@@ -176,7 +176,7 @@ const Home = () => {
       setRideOptions([
         {
           id: "car",
-          name: "UberGo",
+          name: "VeloGo",
           seats: 4,
           time: "2 mins away",
           description: "Affordable, Compact rides for everyone",
@@ -196,7 +196,7 @@ const Home = () => {
         },
         {
           id: "auto",
-          name: "UberAuto",
+          name: "VeloAuto",
           seats: 3,
           time: "2 mins away",
           description: "Affordable, Auto rides for everyone",
@@ -324,9 +324,9 @@ const Home = () => {
   return (
     <div className="relative h-screen bg-slate-950 text-slate-950 overflow-hidden">
       <img
-        className="w-16 absolute left-5 top-5 z-10 pointer-events-none"
-        src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/960px-Uber_logo_2018.svg.png"
-        alt="Uber Logo"
+        className="w-28 absolute left-5 top-5 z-10 pointer-events-none"
+        src="/veloride-logo.svg"
+        alt="VeloRide Logo"
       />
       <Link
         to="/ride-history"

@@ -13,9 +13,9 @@ const CaptainRiding = () => {
     <div className="relative h-screen bg-slate-100 overflow-hidden flex flex-col">
       
       <img
-        className="w-16 absolute left-5 top-5 z-10 pointer-events-none"
-        src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/960px-Uber_logo_2018.svg.png"
-        alt="Uber Logo"
+        className="w-28 absolute left-5 top-5 z-10 pointer-events-none"
+        src="/veloride-logo.svg"
+        alt="VeloRide Logo"
       />
 
       <a 

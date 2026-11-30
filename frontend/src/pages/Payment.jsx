@@ -82,7 +82,7 @@ const Payment = () => {
         key: import.meta.env.VITE_RAZORPAY_KEY_ID,
         amount: order.amount,
         currency: order.currency,
-        name: "Uber5",
+        name: "VeloRide",
         description: `Ride payment - ${ride.pickup} to ${ride.destination}`,
         order_id: order.orderId,
         prefill: {
@@ -172,7 +172,7 @@ const Payment = () => {
               <i className="ri-check-line text-4xl text-emerald-600" />
             </div>
             <h3 className="text-lg font-bold text-slate-900">Payment successful</h3>
-            <p className="text-sm text-slate-500 mt-1">Thanks for riding with Uber5.</p>
+            <p className="text-sm text-slate-500 mt-1">Thanks for riding with VeloRide.</p>
           </div>
         )}
 

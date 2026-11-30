@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" fill="none">
+  <rect width="210" height="48" rx="12" fill="#0F172A"/>
+  <circle cx="24" cy="24" r="8" fill="#F59E0B"/>
+  <text x="42" y="31" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.5">VeloRide Pro</text>
+</svg>

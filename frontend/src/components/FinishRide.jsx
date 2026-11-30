@@ -83,7 +83,7 @@ const FinishRide = ({ finishRidePanelOpen, setFinishRidePanelOpen, ride }) => {
             <h4 className="text-base font-bold text-slate-900 capitalize leading-tight">
               {ride?.user?.fullname?.firstname} {ride?.user?.fullname?.lastname}
             </h4>
-            <p className="text-[11px] font-semibold text-slate-400 mt-1 uppercase tracking-wider">UberGo Passenger</p>
+            <p className="text-[11px] font-semibold text-slate-400 mt-1 uppercase tracking-wider">VeloGo Passenger</p>
           </div>
         </div>
 

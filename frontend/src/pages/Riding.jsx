@@ -52,7 +52,7 @@ const Riding = () => {
   }
 
   const displayRide = selectedRide || {
-    name: "UberGo",
+    name: "VeloGo",
     price: `₹${ride.fare ?? ""}`,
     image: "https://www.pngplay.com/wp-content/uploads/8/Uber-PNG-Photos.png",
   };

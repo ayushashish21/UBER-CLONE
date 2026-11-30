@@ -9,8 +9,8 @@ const RideHistoryCard = ({ ride }) => {
     const navigate = useNavigate();
 
     const vehicleName = {
-        car: "UberGo",
-        auto: "UberAuto",
+        car: "VeloGo",
+        auto: "VeloAuto",
         motorcycle: "Motor Bike",
     };
 

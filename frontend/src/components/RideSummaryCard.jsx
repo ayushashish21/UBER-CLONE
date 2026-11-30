@@ -4,8 +4,8 @@ import "remixicon/fonts/remixicon.css";
 const RideSummaryCard = ({ ride }) => {
 
     const vehicleName = {
-        car: "UberGo",
-        auto: "UberAuto",
+        car: "VeloGo",
+        auto: "VeloAuto",
         motorcycle: "Motor Bike"
     };
 

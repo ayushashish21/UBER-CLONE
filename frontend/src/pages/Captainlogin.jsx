@@ -41,9 +41,9 @@ const Captainlogin = () => {
         <div className="p-7 h-screen flex flex-col justify-between">
             <div>
                 <img
-                    className="w-20 mb-3"
-                    src="https://www.svgrepo.com/show/505031/uber-driver.svg"
-                    alt="Uber Captain"
+                    className="w-36 mb-4"
+                    src="/veloride-captain-logo.svg"
+                    alt="VeloRide Captain"
                 />
 
                 <form onSubmit={submitHandler}>
@@ -84,6 +84,7 @@ const Captainlogin = () => {
                 >
                     Sign in as User
                 </Link>
+            <p className="text-xs text-slate-400 text-center mt-3">Portfolio Demo Project — Not affiliated with any commercial ride-hailing service.</p>
             </div>
         </div>
     )
