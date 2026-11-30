@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
-  <rect width="180" height="48" rx="12" fill="#0F172A"/>
-  <circle cx="24" cy="24" r="8" fill="#10B981"/>
-  <text x="42" y="31" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">VeloRide</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 48" fill="none">
+  <rect width="164" height="48" rx="12" fill="#09090B"/>
+  <path d="M16 15L24.5 33H28.5L37 15H32.2L26.5 27.6L20.8 15H16Z" fill="#FFFFFF"/>
+  <path d="M23.5 15L26.5 21.5L29.5 15H23.5Z" fill="#A1A1AA"/>
+  <text x="47" y="31.5" fill="#FFFFFF" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6">VeloRide</text>
 </svg>
